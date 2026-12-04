@@ -6,7 +6,7 @@
 
 #include "artdaq-utilities/Plugins/MetricMacros.hh"
 #include "fhiclcpp/ParameterSet.h"
-#include "trace.h"
+#include "TRACE/trace.h"
 
 namespace artdaq {
 /**
