@@ -4,9 +4,9 @@
 //
 // An implementation of the MetricPlugin for TRACE
 
+#include "TRACE/trace.h"
 #include "artdaq-utilities/Plugins/MetricMacros.hh"
 #include "fhiclcpp/ParameterSet.h"
-#include "trace.h"
 
 namespace artdaq {
 /**
